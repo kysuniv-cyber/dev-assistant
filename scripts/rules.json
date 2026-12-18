@@ -1,0 +1,16 @@
+{
+  "secret_patterns": [".env", ".env.*", ".credentials.json", "*.pem", "id_rsa*"],
+  "secret_exempt": ["*.example", "*.sample", "*.template"],
+  "protected_patterns": [
+    "{home}/.claude/claude.md",
+    "{home}/.claude/hooks/*",
+    "*/.claude/settings*.json",
+    "*/.claude/safety-guard.json"
+  ],
+  "scope_exempt": [
+    "{home}/.claude/plans/*",
+    "{home}/.claude/projects/*/memory/*"
+  ],
+  "deny_command_patterns": [],
+  "ask_command_patterns": []
+}

@@ -1,0 +1,6 @@
+{
+  "name": "dev-assistant",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "코드 이해(project-insight), 읽기 전용 코드 리뷰, 위험 작업 보호 Hook을 묶은 개발 보조 플러그인"
+}

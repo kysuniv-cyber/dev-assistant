@@ -1,0 +1,24 @@
+# secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*.json
+.npmrc
+.netrc
+.pypirc
+
+# run logs, fixtures and local state
+tests/results/
+*.jsonl
+*.log
+*.err
+__pycache__/
+*.pyc
+.claude/
+.claude.json
